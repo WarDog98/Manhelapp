@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Mangel</string>
+    <string name="cd_mangel_logo">Logotipo de Mangel</string>
+    <string name="loading_title">Mangel</string>
+    <string name="loading_subtitle">Conectando…</string>
+    <string name="loading_slow_hint">Iniciando el servidor, esto puede tardar unos segundos…</string>
+    <string name="loading_progress_description">Progreso de carga de la página</string>
+    <string name="error_offline_title">Sin conexión a internet</string>
+    <string name="error_offline_message">Verifica tu red Wi-Fi o datos móviles y vuelve a intentarlo.</string>
+    <string name="error_load_title">No se pudo cargar Mangel</string>
+    <string name="error_load_message">El servidor tardó demasiado en responder o no está disponible en este momento.</string>
+    <string name="error_ssl_message">La conexión segura con el servidor no pudo verificarse.</string>
+    <string name="action_retry">Reintentar</string>
+    <string name="action_reload">Recargar</string>
+    <string name="action_ok">Aceptar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="download_started">Descargando archivo…</string>
+    <string name="download_failed">No se pudo iniciar la descarga.</string>
+    <string name="external_app_error">No se encontró una app para abrir este enlace.</string>
+    <string name="file_chooser_title">Seleccionar archivo</string>
+    <string name="cd_error_icon">Icono de error de conexión</string>
+</resources>

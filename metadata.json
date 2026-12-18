@@ -1,0 +1,6 @@
+{
+  "name": "Mangel",
+  "description": "Abre mangel.onrender.com de forma nativa dentro de la app sin usar el navegador.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
